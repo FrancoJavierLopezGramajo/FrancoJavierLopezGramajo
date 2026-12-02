@@ -1,5 +1,5 @@
 <!--About-->
-<h2 align="left">☎️ Hi there! I'm Franco. I research and explore the advantages of Artificial Intelligence and Big Data in video and media development. 🌱 My background in social communication, data science, electromechanical and psychosocial techniques has led me to an interdisciplinary understanding of the audiovisual and media field. 💻 I'm programming mainly in Python and I'm interested in Learning Computer Vision, GenAI, Data Engineering and AI Engineering. 😎 The adventure of knowledge leads me to present here my codes.... ⚡⚡</h2>
+<h2 align="left">☎️ Hi there! I'm Franco. I research and explore the advantages of Artificial Intelligence and Big Data in video and media development. 🌱 My background in social communication, data science, electromechanical and psychosocial techniques has led me to an interdisciplinary understanding of the audiovisual and media field. 💻 I'm programming mainly in Python and I'm interested in AI/Data Engineering and Learning Computer Vision. 😎 The adventure of knowledge leads me to present here my codes.... ⚡⚡</h2>
 
 
 
@@ -23,17 +23,14 @@
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/figma.svg" height="30" alt="Figma logo" /><!--Figma-->
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="Canva logo"  /><!--Canvas-->
-  <img width="12" />
-  <img src="https://github.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/blob/main/icon/skill-icons--html5.svg" height="30" alt="HTML5 logo"  /><!--HTML5-->
 </div><hr/>
 
-###
-<!--TerminatorCV-->
-<img align="right" height="150" src="https://i.gifer.com/1TmB.gif"  />
-
-###
 
 <div><!--Develope-->
+<div>
+  <div align="left">
+  <img width="12" />
+  <img src="https://github.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/blob/main/icon/skill-icons--html5.svg" height="30" alt="HTML5 logo"  /><!--HTML5-->
   <img width="12" />
   <img src="https://github.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/blob/main/icon/skill-icons--css3.svg" height="30" alt="CSS3 logo"  /><!--CSS3-->
   <img width="12" />
@@ -83,7 +80,22 @@
   <img width="12" />
   <img src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_black-2.png" height="46" alt="OpenCV logo" /><!--OpenCV-->
   <img width="12" />
+  </div>
+</div>
+<div>
+  <div align="right">
+<!--TerminatorCV-->
+<img align="right" height="150" src="https://i.gifer.com/1TmB.gif"  />
+  </div>
+</div>
+</div><hr/>
+
+
+<div><!--Open Source && Artificial Intelligence-->
+<div align="left">
   <img src="https://github.com/homarr-labs/dashboard-icons/blob/main/svg/open-source-initiative.svg"  height="30" alt="Open Source Initiative" /><!--Open Source Initiative-->
+  <img width="12" />
+  <img src="https://github.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/blob/main/icon/FSF_logo.png" height="30" alt="FSF logo"  /><!--FSF-->
   <img width="12" />
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Linux-Dark.svg?short_path=608680d" height="30" alt="Linux Dark logo" /><!--Linux-->
   <img width="12" />
@@ -101,11 +113,21 @@
   <img width="12" />
   <img src="https://cdn.simpleicons.org/mercurial/999999" height="30" alt="Mercurial logo" /><!--Mercurial-->
 </div>
+<div align="right">
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/ollama/default.svg" height="30" alt="Ollama logo"  /><!--Ollama-->
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/qwen/default.svg"   height="30" alt="Qwen code logo"  /><!--Qwen code-->
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/fal/color.svg" height="30" alt="FAL logo"  /><!--FAL-->
+</div>
+</div><hr/>
+
 
 ###
 
+
 <!--Contact & Networks 1-->
-<hr/>
 <div align="left">
   <a href="https://www.linkedin.com/in/francolg">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
