@@ -23,11 +23,15 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="Canva logo"  /><!--Canvas-->
   </div>
 
-
   <div><hr/></div>
 
-<div align="center">
-  <div align="left"><!--Develope-->
+<div height="200">
+  <div>
+  <!--TerminatorCV-->
+    <img align="right" height="150" src="https://i.gifer.com/1TmB.gif"  />
+  </div>
+  
+  <div align="left" width="100"><!--Develope-->
   <img width="12" />
   <img src="https://github.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/blob/main/icon/skill-icons--html5.svg" height="30" alt="HTML5 logo"  /><!--HTML5-->
   <img width="12" />
@@ -78,17 +82,15 @@
   <img src="https://github.com/homarr-labs/dashboard-icons/blob/main/svg/powerbi.svg"  height="30" alt="PowerBI logo" /><!--PowerBI-->
   <img width="12" />
   <img src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_black-2.png" height="46" alt="OpenCV logo" /><!--OpenCV-->
+    <br/>
+    <br/>
+    <br/>
   </div>
-  <div>
-  <!--TerminatorCV-->
-    <img align="right" height="150" src="https://i.gifer.com/1TmB.gif"  />
   </div>
-</div>
 
   <div><hr/></div>
-
   
-<div align="center">
+<div>
   <div align="center"><!--Open Source && Artificial Intelligence-->
   <img width="12" />
   <img src="https://github.com/homarr-labs/dashboard-icons/blob/main/svg/open-source-initiative.svg"  height="30" alt="Open Source Initiative" /><!--Open Source Initiative-->
@@ -116,16 +118,13 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/ollama/default.svg" height="30" alt="Ollama logo"  /><!--Ollama-->
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/qwen/default.svg"   height="30" alt="Qwen code logo"  /><!--Qwen code-->
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/qwen.svg" height="30" alt="Qwen code logo"  /><!--Qwen code-->
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/fal/color.svg" height="30" alt="FAL logo"  /><!--FAL-->
   </div>
   </div>
 
   <div><hr/></div>
-
-
-
 
 
 <div>
@@ -158,12 +157,12 @@
   <a href="https://www.freecodecamp.org/FrancoLG">
     <img src="https://img.shields.io/static/v1?message=FreeCodeCamp&logo=freecodecamp&label=&color=03031c&logoColor=white&style=for-the-badge" height="35" alt="freecodecamp logo" />
   </a>
+  <br/>
+  <br/>
+  <br/>
 </div>
 
-<div align="center">
-<!--SnakeGame-->
-<div>
-  <img src="https://raw.githubusercontent.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/asset/main/snake-game.gif" alt="snake game animation">
-</div>
-</div>
 
+<div align="center"><!--SnakeGame-->
+  <img src="https://github.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/blob/main/assets/gif_snake.gif" alt="snake game animation">
+</div>
