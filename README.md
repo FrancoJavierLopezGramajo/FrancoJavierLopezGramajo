@@ -1,13 +1,7 @@
 <!--About-->
 
-
-###
-<!--TerminatorCV-->
-<img align="right" height="150" src="https://i.gifer.com/1TmB.gif"  />
-
-###
-
 <h2 align="left">☎️ Hi there! I'm Franco. I research and explore the advantages of Artificial Intelligence and Big Data in video and media development. 🌱 My background in social communication, data science, electromechanical and psychosocial techniques has led me to an interdisciplinary understanding of the audiovisual and media field. 💻 I'm programming mainly in Python and I'm interested in AI/Data Engineering and Learning Computer Vision. 😎 The adventure of knowledge leads me to present here my codes.... ⚡⚡</h2>
+
 
 <div>
   <div align="center"><!--Design--> 
@@ -32,8 +26,8 @@
 
   <div><hr/></div>
 
-
-  <div align="center"><!--Develope-->
+<div align="center">
+  <div align="left"><!--Develope-->
   <img width="12" />
   <img src="https://github.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/blob/main/icon/skill-icons--html5.svg" height="30" alt="HTML5 logo"  /><!--HTML5-->
   <img width="12" />
@@ -84,13 +78,17 @@
   <img src="https://github.com/homarr-labs/dashboard-icons/blob/main/svg/powerbi.svg"  height="30" alt="PowerBI logo" /><!--PowerBI-->
   <img width="12" />
   <img src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_black-2.png" height="46" alt="OpenCV logo" /><!--OpenCV-->
-  </div> 
-
+  </div>
+  <div>
+  <!--TerminatorCV-->
+    <img align="right" height="150" src="https://i.gifer.com/1TmB.gif"  />
+  </div>
+</div>
 
   <div><hr/></div>
 
-
-  <div align="center">
+  
+<div align="center">
   <div align="center"><!--Open Source && Artificial Intelligence-->
   <img width="12" />
   <img src="https://github.com/homarr-labs/dashboard-icons/blob/main/svg/open-source-initiative.svg"  height="30" alt="Open Source Initiative" /><!--Open Source Initiative-->
@@ -126,12 +124,11 @@
 
   <div><hr/></div>
 
-  </div>
 
 
 
 
-
+<div>
 <div align="center"><!--Contact & Networks 1-->
   <a href="https://www.linkedin.com/in/francolg">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
@@ -151,7 +148,6 @@
 </div>
 
 
-
 <div align="center"><!-- Contact & Networks 2 -->
   <a href="https://www.kaggle.com/francolopezgramajo">
     <img src="https://img.shields.io/static/v1?message=Kaggle&logo=kaggle&label=&color=20BEFF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="kaggle logo" />
@@ -164,10 +160,10 @@
   </a>
 </div>
 
-
-###
-
+<div align="center">
 <!--SnakeGame-->
-![image animation](assets/gif_snake.gif) 
+<div>
+  <img src="https://raw.githubusercontent.com/FrancoJavierLopezGramajo/FrancoJavierLopezGramajo/asset/main/snake-game.gif" alt="snake game animation">
+</div>
 </div>
 
